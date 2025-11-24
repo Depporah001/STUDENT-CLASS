@@ -1,0 +1,50 @@
+class student{
+    string name;
+    double marks;
+//constructor
+student(string name,double marks){
+    this.name=name;
+    this.marks=marks;
+}
+//display details
+void displaydetails(){
+    system.out.println("Student name:" + name);
+    system.out.println("Marks:"+ marks);
+}
+  }
+//grade calculator
+class Grade Calculator{
+     string calculateGrade(double marks){
+        if(marks>=90){
+           return"A";
+       }else if(marks>=75){
+           return"B";
+       }else if(marks>=50){
+           return"C";
+       }else{
+            return"D";
+    }
+  }
+}
+import java.util.scanner;
+public class MainApp{
+     public static void main(string[]args){
+       Scanner scanner=new
+       Scanner(System.in);
+//Accept user input to create a student object
+     system.out.println("Enter student name:");
+     string name=scanner.nextline();
+     system.out.println("Enter student marks:");
+      double marks=scanner.nextDouble();
+     Student student=new student(name,marks);
+  GradeCalculator gc=new
+GradeCalculator();
+//compute tyhe grade
+string grade=gc.calculateGrade(marks);
+//Display details and grade
+student.displaydetails();
+system.out.println("Grade:"+ grade);
+scanner.close();
+  }
+}
+
